@@ -1,7 +1,6 @@
 ShoreFetch
 
-ShoreFetch adalah konfigurasi Fastfetch dgn ascii ShoreFetch
-Project ini menyediakan script installer supaya setup bisa langsung jalan lewat terminal.
+ShoreFetch adalah konfigurasi Fastfetch dengan ascii Shorekeeper.
 
 ---
 
