@@ -19,7 +19,7 @@ Features
 
 ---
 
-🛠️ Requirements
+Requirements
 
 - A Brainware
 - A Hardware
