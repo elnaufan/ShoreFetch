@@ -6,7 +6,7 @@ ShoreFetch adalah konfigurasi Fastfetch dengan ascii Shorekeeper.
 
 Preview
 
-<img width="1419" height="845" alt="Screenshot_20260223_164253" src="https://github.com/user-attachments/assets/e2243fb7-33a1-452c-be33-ebef9fa1d43d" />
+<img width="1327" height="804" alt="image" src="https://github.com/user-attachments/assets/3012fc80-870d-4b8e-bbf2-33a44c2aa3ba" />
 
 ---
 
