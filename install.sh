@@ -17,41 +17,38 @@ echo -e "${LIGHTBLUE}│    ✿ Fastfetch shorekeeper wuwa    ✿    │${RESET}
 echo -e "${LIGHTBLUE}╰─────────────────────────────────────────╯${RESET}"
 echo ""
 
-install_fastfetch() {
-  if command -v pacman &>/dev/null; then
-    sudo pacman -S --noconfirm fastfetch
-
-  elif command -v apt &>/dev/null; then
-    sudo apt install -y fastfetch
-
-  elif command -v dnf &>/dev/null; then
-    sudo dnf install -y fastfetch
-
-  elif command -v zypper &>/dev/null; then
-    sudo zypper install -y fastfetch
-
-  elif command -v xbps-install &>/dev/null; then
-    sudo xbps-install -Sy fastfetch
-
-  elif command -v apk &>/dev/null; then
-    sudo apk add fastfetch
-
-  elif command -v nix-env &>/dev/null; then
-    nix-env -iA nixpkgs.fastfetch
-
-  else
-    echo "Distro / package manager tidak didukung oleh ShoreFetch"
-    exit 1
-  fi
-}
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
 echo "Installing Fastfetch..."
-# Install fastfetch
-install_fastfetch
+if command -v pacman &>/dev/null; then
+  sudo pacman -S --noconfirm fastfetch
 
-# Pasang config
+elif command -v apt &>/dev/null; then
+  sudo apt install -y fastfetch
+
+elif command -v dnf &>/dev/null; then
+  sudo dnf install -y fastfetch
+
+elif command -v zypper &>/dev/null; then
+  sudo zypper install -y fastfetch
+
+elif command -v xbps-install &>/dev/null; then
+  sudo xbps-install -Sy fastfetch
+
+elif command -v apk &>/dev/null; then
+  sudo apk add fastfetch
+
+elif command -v nix-env &>/dev/null; then
+  nix-env -iA nixpkgs.fastfetch
+
+else
+  echo "Distro / package manager tidak didukung oleh ShoreFetch"
+  exit 1
+fi
+
 echo "Installing config..."
-cp -r ~/ShoreFetch/fastfetch/ ~/.config/
+mkdir -p "$HOME/.config/fastfetch"
+cp -r "$SCRIPT_DIR/fastfetch/." "$HOME/.config/fastfetch/"
 
 echo "Done! "
 fastfetch
